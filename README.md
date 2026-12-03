@@ -65,9 +65,9 @@ With a highly analytical mindset, I specialize in solving complex logical proble
 
 ### 🎓 Education & Certifications
 
-- 🚀 **Master in AI & Big Data Development** | *Starting: Sept 2026*
+- 🚀 **Master in AI & Big Data Development** | *Expected Graduation: June 2027*
   - Includes **Nex-IA Google AI Tools Certification**.
-- 💻 **Higher Degree in Multiplatform Application Development (DAM)** | *Expected Graduation: May 2026*
+- 💻 **Higher Degree in Multiplatform Application Development (DAM)** | *Graduated: May 2026*
 - 🔧 **Technician in Microcomputer Systems and Networks (SMR)** | *Graduated: 2024*
 
 ---
